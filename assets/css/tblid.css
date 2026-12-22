@@ -1,0 +1,41 @@
+.tblid-login { text-align: center; margin: 12px 0 4px; }
+.tblid-login .tblid-qr, .tblid-enroll-box .tblid-qr { display: inline-block; padding: 8px; background: #fff; line-height: 0; }
+.tblid-login .tblid-qr img, .tblid-login .tblid-qr canvas,
+.tblid-enroll-box .tblid-qr img, .tblid-enroll-box .tblid-qr canvas { max-width: 100%; height: auto; }
+.tblid-login .tblid-msg { margin: 8px 0 0; font-size: 13px; }
+.tblid-login.tblid-dim .tblid-qr { opacity: .25; }
+.tblid-or { display: flex; align-items: center; gap: 8px; margin: 16px 0 0; color: #646970; font-size: 12px; clear: both; }
+.tblid-or::before, .tblid-or::after { content: ""; flex: 1; border-top: 1px solid #dcdcde; }
+.tblid-enroll-box { margin-top: 12px; }
+.tblid-login .tblid-open { display: block; margin: 10px auto 0; max-width: 260px; text-align: center; }
+.tblid-login .tblid-open:not(.button) { text-decoration: underline; }
+.tblid-login .tblid-open, .tblid-enroll-box .tblid-open { white-space: normal; height: auto; min-height: 36px; line-height: 1.4; padding: 8px 14px; box-sizing: border-box; width: 100%; }
+
+/* Accountpagina [tblid_account] */
+.tblid-account { max-width: 760px; }
+.tblid-account h3 { margin: 1.4em 0 .6em; }
+.tblid-cols { display: flex; flex-wrap: wrap; gap: 32px; }
+.tblid-col { flex: 1 1 260px; }
+.tblid-col .tblid-login { text-align: left; margin-top: 0; }
+.tblid-account form p { margin: 0 0 12px; }
+.tblid-account label { display: block; font-weight: 600; margin-bottom: 4px; }
+.tblid-account label[for="rememberme"], .tblid-account .login-remember label { display: inline; font-weight: normal; }
+.tblid-account input[type=text], .tblid-account input[type=email], .tblid-account input[type=password] { width: 100%; max-width: 360px; box-sizing: border-box; padding: 8px 10px; }
+.tblid-button, .tblid-account #wp-submit { display: inline-block; padding: 10px 18px; border: 0; border-radius: 4px; background: #89c140; color: #fff !important; font-weight: 600; text-decoration: none !important; cursor: pointer; line-height: 1.3; }
+.tblid-button:hover, .tblid-account #wp-submit:hover { background: #6fa22c; }
+.tblid-link { background: none; border: 0; padding: 0; color: #b32d2e; text-decoration: underline; cursor: pointer; font: inherit; }
+.tblid-notice { padding: 12px 16px; border-left: 4px solid #72aee6; background: #f0f6fc; margin: 0 0 16px; }
+.tblid-notice ul { margin: 0; padding-left: 18px; }
+.tblid-notice-error { border-color: #d63638; background: #fcf0f1; }
+.tblid-notice-success { border-color: #00a32a; background: #edfaef; }
+.tblid-creds { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+.tblid-creds th, .tblid-creds td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e0e0e0; }
+.tblid-enroll-wrap { margin-top: 24px; padding: 16px 20px; border: 1px solid #e0e0e0; border-radius: 6px; }
+.tblid-enroll-wrap.tblid-highlight { border-color: #89c140; background: #f6fbef; }
+.tblid-enroll-wrap h3 { margin-top: 0; }
+.tblid-account .tblid-open { display: block; max-width: 260px; text-align: center; }
+.tblid-account .tblid-open[hidden] { display: none; }
+.tblid-hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.tblid-switch { margin-top: 24px; }
+.tblid-account .tblid-login .tblid-open { margin: 10px 0 0; background: #89c140; color: #fff; border: 0; box-shadow: none; }
+.tblid-account .tblid-login .tblid-msg { font-size: 13px; }
